@@ -35,6 +35,8 @@ npm run dev
 
 ## Login demo
 
+> **Demo accounts only.** The logins below are created by the local database seed so you can try the app on your machine. They are not production credentials. Do not deploy this seed to a public server, and change the seed password if you ever host a shared demo.
+
 Semua password: `Admin12345`
 
 - admin@assistdoc.com

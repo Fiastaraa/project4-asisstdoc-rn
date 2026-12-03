@@ -1,4 +1,4 @@
-# AssistDoc Mobile — Complete Client Migration
+# AssistDoc
 
 This project is a React Native / Expo migration of the existing AssistDoc `client` application. The existing Express + Prisma + PostgreSQL `server` remains the single backend.
 
@@ -130,6 +130,8 @@ Database: connected
 Only after this succeeds should you test login.
 
 ## Demo accounts from the supplied seed
+
+> **Demo accounts only.** The logins below are created by the local database seed so you can try the app on your machine. They are not production credentials. Do not deploy this seed to a public server, and change the seed password if you ever host a shared demo.
 
 ```text
 admin@assistdoc.com       Admin12345
